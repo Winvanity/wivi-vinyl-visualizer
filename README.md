@@ -32,7 +32,7 @@ If you want to run or build the project from source, follow these steps:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/wivi-vinyl-visualizer.git
+   git clone https://github.com/winvanity/wivi-vinyl-visualizer.git
    cd wivi-vinyl-visualizer
    ```
 
